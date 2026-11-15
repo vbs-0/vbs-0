@@ -8,7 +8,6 @@
 
 ### What I build
 
-- 🏢 **Emplinx**: a multi-tenant HRMS (Django + PostgreSQL) and its Flutter mobile app, running in production at app.emplinx.com.
 - 🎓 **[StudEase](https://github.com/vbs-0/studease)**: tuition, scholarships and payments reconciled three ways against an append-only ledger. [Live →](https://studease.is-cool.dev)
 - 💸 **[PAM](https://github.com/vbs-0/pam)**: a household finance register for UPI, bank and card transactions. FastAPI, React and Flutter. [Live →](https://pam.is-cool.dev)
 - 🔐 **[QuantumLink-PQC](https://github.com/vbs-0/QuantumLink-PQC)**: post-quantum messaging with Kyber-512, Dilithium-2 and AES-256-GCM.
