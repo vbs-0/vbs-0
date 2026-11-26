@@ -12,6 +12,11 @@
 - 💸 **[PAM](https://github.com/vbs-0/pam)**: a household finance register for UPI, bank and card transactions. FastAPI, React and Flutter. [Live →](https://pam.is-cool.dev)
 - 🔐 **[QuantumLink-PQC](https://github.com/vbs-0/QuantumLink-PQC)**: post-quantum messaging with Kyber-512, Dilithium-2 and AES-256-GCM.
 - 📱 **[Redmi 13C 5G "air" bring-up](https://github.com/vbs-0/device_xiaomi_air)**: device tree, vendor blobs, kernel and [TWRP](https://github.com/vbs-0/twrp_xiaomi_air) for MT6835.
+- 📋 **[ClipBridge](https://github.com/vbs-0/clipbridge)**: clipboard and screenshot bridge between Windows and Android over the local network — Rust + Kotlin, AES-256-GCM, no cloud.
+- 🧪 **[Notepad, four ways](https://github.com/vbs-0/notepad-showdown)**: one app built in Kotlin, Flutter, Rust+Slint and no_std Rust, with what each stack costs in APK size and code.
+- 🤖 **[ai-bridge-mcp](https://github.com/vbs-0/ai-bridge-mcp)**: MCP bridge and dashboard so several coding agents share one board, one patterns file and one usage ledger.
+- 📱 **[TermADB](https://github.com/vbs-0/termadb)**: ADB and Fastboot client that runs on the phone itself, over Wi-Fi.
+- 🔋 **[Pulse](https://github.com/Garuda-Technologies/pulse)**: no-root app freezer and system monitor for Android.
 - 🧪 Machine-learning projects: [Predoctor](https://github.com/vbs-0/predoctor1.2), [RL car game](https://github.com/vbs-0/RL) and [Smart Crop Management](https://github.com/vbs-0/smart-crop-management).
 
 ### Stack
